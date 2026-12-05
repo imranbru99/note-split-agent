@@ -6,6 +6,10 @@ The sheet is a torn notebook page with graphite rules and a margin line. A dark 
 
 Website: https://imrandev.bd
 
+## Features
+
+- **Notebook keeper.** Cream paper torn from the pad after the Thursday lecture.
+
 ## Setup
 
 ```bash
