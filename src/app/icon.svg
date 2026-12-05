@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Note Split">
+  <rect width="32" height="32" rx="4" fill="#2f2c28"/>
+  <path d="M9 3.5h15.5v25H11.2L9 26.2l1.6-1.8L9 22.6l1.6-1.8L9 19l1.6-1.8L9 15.4l1.6-1.8L9 11.8l1.6-1.8L9 8.2l1.6-1.8z" fill="#f7f1e4"/>
+  <path d="M13 4.5v23" stroke="#b55245" stroke-width="1.2"/>
+  <path d="M15 11h8M15 16h8M15 21h6" stroke="#5c564c" stroke-width="1.1" stroke-linecap="round"/>
+</svg>
